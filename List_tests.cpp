@@ -174,6 +174,16 @@ TEST(test_assign) {
     l2.push_back(4);
     ASSERT_EQUAL(l.size(), 3);
     ASSERT_EQUAL(l.back(), 3);
+
+    l2.front() = 10;
+    ASSERT_EQUAL(l.front(), 1);
+
+    List<int> l3;
+    l2 = l3;
+    ASSERT_TRUE(l2.empty());
+    l2.push_back(10);
+    ASSERT_EQUAL(l2.front(), 10);
+    ASSERT_EQUAL(l2.back(), 10);
 }
 
 TEST(test_erase_first) {

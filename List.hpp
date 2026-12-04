@@ -332,9 +332,6 @@ public:
   }
 };
 
-//List
-
-
 ////////////////////////////////////////////////////////////////////////////////
 // Add your member function implementations below or in the class above
 // (your choice). Do not change the public interface of List, although you
